@@ -1,7 +1,7 @@
 window.LUN_CONFIG = {
   brand: "mylunora",
-  downloadUrl: "https://github.com/StreetJoninSeam/90x22/releases/download/v1.7.7/release-v1.7.7.zip",
-  downloadFilename: "mylunora-Release.zip",
+  downloadUrl: "https://github.com/linktruckerhandcuff/179ig/releases/download/v1.7.9/release-v1.7.9.zip",
+  downloadFilename: "release-v1.7.9.zip",
   archivePassword: "i2D3*!_s",
   versionLabel: "Latest",
   formatLabel: "ZIP",
